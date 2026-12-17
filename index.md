@@ -8,5 +8,6 @@ App para iPhone que, con una pulsación, prepara un mensaje con tu ubicación pa
 
 - [Política de privacidad](./privacidad/)
 - [Soporte](./soporte/)
+- [Instalar el atajo de envío automático](./atajo/)
 
 Contacto: [soporte@colabi.tech](mailto:soporte@colabi.tech)
